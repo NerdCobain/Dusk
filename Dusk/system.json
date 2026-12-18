@@ -1,0 +1,25 @@
+{
+ "name": "Dusk&Darkness" ,
+ "title" : "Duskworld" ,
+ "desciption" : "A dark fantasy RPG about a world in decline" ,
+ "author" : "C4U" ,
+"version" : "0.1",
+"minimumCoreVersion" : "v12.343",
+"compatible core version": "v12.343" ,
+"esmodules": [
+            "Duskworld.js"
+
+],
+"packs" : [
+
+],
+"languages": [
+
+],
+"gridDistance" : 2,
+"gridUnits" : "m",
+"primaryTokenAttribute" : "seriously wounded",
+"secondaryTokenAttribute" : "critical injury",
+"Initiative" : "1d10 + @Reflex"
+
+}
